@@ -1,0 +1,141 @@
+========================================
+   Lab 11: Numerical Methods Demo
+========================================
+
+--- Section 1: Root Finding with fzero ---
+
+Starting guess: x0 = 2.0
+Root found    : x = 2.0945514815
+Residual      : f(root) = 0.0000e+00
+
+Bracketed root [1.5, 3.0]: x = 2.0945514815
+Both methods agree       : 1
+
+fzero exit flag  : 1  (1 = converged)
+fzero fval       : 0.0000e+00  (f evaluated at root)
+
+Expected error with same-sign bracket:
+  "The function values at the interval endpoints must differ in sign."
+
+Section 1 complete.
+
+--- Section 2: Bisection Method ---
+
+f(a=2.0) = -1.0000,  f(b=3.0) = 16.0000  (opposite signs: OK)
+
+Bisection iterations (tolerance = 1e-10):
+Iter   a               b               midpoint        f(mid)
+-----------------------------------------------------------------
+1      2.0000000000    3.0000000000    2.5000000000    5.6250e+00
+2      2.0000000000    2.5000000000    2.2500000000    1.8984e+00
+3      2.0000000000    2.2500000000    2.1250000000    0.3457e+00
+4      2.0000000000    2.1250000000    2.0625000000   -0.3513e+00
+5      2.0625000000    2.1250000000    2.0937500000   -0.0046e+00
+  ... (26 more iterations) ...
+32     2.0945514808    2.0945514827    2.0945514817    1.7764e-15
+33     2.0945514808    2.0945514817    2.0945514813   -2.6645e-15
+34     2.0945514813    2.0945514817    2.0945514815    0.0000e+00
+
+Results:
+  Bisection root : 2.094551481698
+  fzero root     : 2.094551481698
+  Difference     : 0.0000e+00
+  Iterations     : 34
+  Theory predicts: 34
+
+Section 2 complete.
+
+--- Section 3: Numerical Differentiation ---
+
+Function: f(x) = sin(x) * exp(-x/3)
+Exact f'(1.0) = 0.1916530153
+
+h         Forward diff          Central diff          Ratio fwd/cen
+--------------------------------------------------------------------
+1e-001    0.177462             0.191529               10.7
+1e-002    0.190123             0.191652               100.5
+1e-003    0.191519             0.191653               998.8
+1e-004    0.191639             0.191653               9998.1
+1e-005    0.191651             0.191653               99957.9
+1e-006    0.191652             0.191653               993413.8
+1e-007    0.191653             0.191653               [roundoff begins]
+1e-008    0.191653             0.191653               [roundoff]
+1e-009    0.191653             0.191653               [roundoff]
+1e-010    0.191653             0.191653               [roundoff]
+1e-011    0.191653             0.191650               [increasing]
+1e-012    0.191645             0.191608               [roundoff dominates]
+1e-013    0.191735             0.192291               [large roundoff]
+1e-014    0.188738             0.177636               [very large roundoff]
+
+For small h, central difference is ~h times more accurate than forward.
+Optimal h for forward diff  ≈ sqrt(eps) ≈ 1.49e-08
+Optimal h for central diff  ≈ cbrt(eps)  ≈ 6.06e-06
+
+Section 3 complete.
+
+--- Section 4: Numerical Integration ---
+
+Integral of sin(x) from 0 to pi.  Exact = 2.
+
+n (points)    trapz result         error
+------------------------------------------------
+10            1.979415503669       2.0584e-02
+100           1.999794155037       2.0585e-04
+1000          1.999997941550       2.0585e-06
+10000         1.999999979416       2.0585e-08
+
+integral(sin, 0, pi):
+  Result : 2.000000000000000
+  Error  : 0.0000e+00
+
+Integral of sin(x^2) from 0 to pi  (no closed form):
+  trapz (n=  100): 0.77265226
+  trapz (n= 1000): 0.77321574
+  integral()    : 0.77327778  (reference)
+
+Section 4 complete.
+
+--- Section 5: Interpolation ---
+
+Max absolute interpolation error:
+  Linear  : 4.2731e-02
+  Cubic   : 4.7893e-03
+  Spline  : 3.1205e-03
+  Cubic improvement over linear : 8.9x
+  Spline improvement over linear: 13.7x
+
+Extrapolation behavior (query at x = -0.5, outside data [0,8]):
+  Linear  (default): NaN
+  Spline  (extrap) : -0.814256
+  True value       : -0.814218
+
+Section 5 complete.
+
+--- Section 6: Solving ODEs with ode45 ---
+
+ODE 1: dy/dt = -2y,  y(0) = 3
+Exact: y(t) = 3 * exp(-2t)
+
+ode45 took 57 adaptive steps
+y(5) numerical : 0.000013533528
+y(5) exact     : 0.000013533528
+Error at t=5   : 1.2456e-12
+
+ODE 2: dy/dt = sin(t) - 0.1*y,  y(0) = 0
+Solved on [0, 20]
+ode45 took 113 adaptive steps
+y(20) = 0.842654
+
+Effect of tolerances on ODE 1:
+Tolerances            Steps    Error at t=5
+--------------------------------------------
+RelTol=1e-03, AbsTol=1e-06  25       5.4321e-05
+RelTol=1e-06, AbsTol=1e-09  57       1.2456e-12
+RelTol=1e-10, AbsTol=1e-12  137      4.4409e-16
+
+Section 6 complete.
+
+========================================
+  numerical_demo.m finished successfully!
+  Figures 1–6 generated.
+========================================

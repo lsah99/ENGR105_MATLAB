@@ -1,0 +1,87 @@
+=== Section 1: Numeric Types ===
+
+a = 42,  class = double
+b = 42,  class = int32
+
+Memory comparison (use whos in Command Window):
+  Name      Size            Bytes  Class     Attributes
+
+  x_d       1x1                 8  double
+  x_i       1x1                 4  int32
+  x_s       1x1                 4  single
+
+int8(127) + int8(1) = 127  (saturates, not -128)
+
+pi as double: 3.141592653589793
+pi as single: 3.14159274
+pi as int32 : 3
+
+isa(pi_double, 'double') = 1
+isa(pi_int,    'int32')  = 1
+isnumeric(pi_double)      = 1
+
+=== Section 2: Characters and Strings ===
+
+class of c1: char
+c1 length:   5
+c1(1):       H
+c1(2:4):     ell
+Concatenated: Hello, World!
+ASCII of 'A': 65
+Char from 65: A
+
+class of s1: string
+s1 length:   6
+Concatenated string: MATLAB is fun
+upper:    MATLAB
+lower:    matlab
+strtrim:  |hello|
+strcmp c1=='Hello': 1
+s1 == "MATLAB":      1
+contains 'quick': 1
+Word count: 4
+Rejoined: the-quick-brown-fox
+
+=== Section 3: Logical Values ===
+
+class(true): logical
+true = 1, false = 0
+
+x = 7
+x > 5:  1
+x == 7: 1
+x ~= 3: 1
+x <= 6: 0
+
+a = true, b = false
+a && b: 0
+a || b: 1
+~a:     0
+xor(a,b): 1
+
+logical(0):   0
+logical(42):  1
+logical(-1):  1
+
+Eligible (age>=18 AND height>160): 1
+
+=== Section 4: Formatted Output ===
+
+Integer:     42
+Float:       3.141590
+2 decimals:  3.14
+Scientific:  1.230000e-04
+String:      hello
+Percent:     100%
+
+--- Column alignment ---
+      Name      Score      Grade
+     Alice      95.68          A
+       Bob      82.30          B
+     Carol      77.10          C
+
+Name	Age	City
+Alice	20	Boston
+Bob	25	Denver
+
+Product: MATLAB version R2023a released in 2023

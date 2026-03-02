@@ -1,0 +1,137 @@
+========================================
+     Lab 06: LOOPS — DEMO SCRIPT
+========================================
+
+--- Section 1: for Loops ---
+
+Counting 1 to 5:
+  i = 1
+  i = 2
+  i = 3
+  i = 4
+  i = 5
+
+Sum of 1 to 100 = 5050
+Gauss formula:   5050
+
+Even numbers 2 to 10 (step 2): 2 4 6 8 10
+
+Countdown from 5: 5 4 3 2 1 Liftoff!
+
+First 7 primes and their squares:
+   2^2 =   4
+   3^2 =   9
+   5^2 =  25
+   7^2 =  49
+  11^2 = 121
+  13^2 = 169
+  17^2 = 289
+
+Fruit list:
+  1. apple
+  2. banana
+  3. cherry
+  4. date
+
+First 8 perfect squares: 1 4 9 16 25 36 49 64
+
+--- Section 2: while Loops ---
+
+while countdown:
+  5
+  4
+  3
+  2
+  1
+  Blast off!
+
+First 2^n > 1000:  2^10 = 1024
+
+Harmonic series: need 83 terms to exceed 5.0 (sum = 5.002068)
+
+Newton-Raphson sqrt(144):
+  Result:      12.0000000000
+  MATLAB sqrt: 12.0000000000
+  Iterations:  7
+
+--- Section 3: break and continue ---
+
+Numbers 1-15 that are NOT divisible by 3:
+  1 2 4 5 7 8 10 11 13 14
+
+First prime > 50:
+  Found: 53
+
+Array: 4 -3 7 0 -1 2 -8 5 3
+Sum of 4 positive elements: 19
+
+First element of rand array exceeding 0.9:
+  Element 2 = 0.9119 > 0.9
+
+--- Section 4: Nested Loops ---
+
+6x6 Multiplication Table:
+    |   1   2   3   4   5   6
+---+------------------------
+ 1 |   1   2   3   4   5   6
+ 2 |   2   4   6   8  10  12
+ 3 |   3   6   9  12  15  18
+ 4 |   4   8  12  16  20  24
+ 5 |   5  10  15  20  25  30
+ 6 |   6  12  18  24  30  36
+
+Matrix M where M(i,j) = i+j (4x4):
+   2   3   4   5
+   3   4   5   6
+   4   5   6   7
+   5   6   7   8
+
+4x4 Checkerboard (1=black, 0=white):
+   1   0   1   0
+   0   1   0   1
+   1   0   1   0
+   0   1   0   1
+
+Distance matrix D where D(i,j) = |i-j| (5x5):
+   0   1   2   3   4
+   1   0   1   2   3
+   2   1   0   1   2
+   3   2   1   0   1
+   4   3   2   1   0
+
+--- Section 5: Pre-allocation ---
+
+Dynamic growth   (30000 elements): X.XXXX s
+Pre-allocation   (30000 elements): X.XXXX s
+Speedup ratio:   XX.Xx
+Results identical: 1
+
+Filled 50x80 matrix with sin*cos values.
+Center element M(25,40) = 0.0000
+
+sqrt of positives (NaN for non-positive):
+   2.0000      NaN   3.0000      NaN   4.0000      NaN   5.0000
+
+--- Section 6: Collatz Sequence ---
+
+Collatz sequence starting at 27:
+  Steps to reach 1: 111
+  Maximum value:    9232
+  Sequence length:  112 values
+
+  First 15 values: 27 82 41 124 62 31 94 47 142 71 214 107 322 161 484 ...
+
+Starting  Steps
+--------  -----
+       1      0
+       2      1
+       3      7
+       6      8
+      10      6
+      15     17
+      27    111
+
+========================================
+       Loops demo complete!
+========================================
+Now open exercises.m and complete all four exercises.

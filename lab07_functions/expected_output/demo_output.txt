@@ -1,0 +1,35 @@
+========================================
+ Lab 07: Functions Demo
+========================================
+
+--- Section 1: circleArea ---
+Circle area (r=5): 78.5398
+Circle area (r=10): 314.1593
+
+--- Section 2: celsiusToFahrenheit ---
+0 C = 32.0 F
+100 C = 212.0 F
+-40 C = -40.0 F
+37 C = 98.6 F
+
+--- Section 3: statsReport ---
+Data: 4 8 15 16 23 42
+Min = 4, Max = 42, Range = 38
+
+--- Section 4: isPrime_custom ---
+2 is prime: YES
+17 is prime: YES
+18 is prime: NO
+1 is prime: NO
+97 is prime: YES
+
+--- Section 5: factorialRecursive ---
+0! = 1
+1! = 1
+5! = 120
+10! = 3628800
+
+--- Section 6: Anonymous Functions ---
+Double of 7: 14
+Square of 5: 25
+Cubed vector: 1 8 27 64 125

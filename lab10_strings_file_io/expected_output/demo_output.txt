@@ -1,0 +1,168 @@
+========================================
+  Lab 10: Strings and File I/O Demo
+========================================
+
+--- Section 1: String Operations ---
+
+Original string : "Hello, MATLAB World!"
+Length          : 20 characters
+Uppercase       : "HELLO, MATLAB WORLD!"
+Lowercase       : "hello, matlab world!"
+
+Index of "MATLAB" in string : 8
+Indices of "abc" in "abcabcabc" : [1  4  7]
+
+After strrep("World"->"Universe") : "Hello, MATLAB Universe!"
+Date with dashes replaced by slashes: "2026/02/25"
+
+CSV line: "Alice,88,91,85,90,A"
+Split into 6 parts:
+  parts{1} = "Alice"
+  parts{2} = "88"
+  parts{3} = "91"
+  parts{4} = "85"
+  parts{5} = "90"
+  parts{6} = "A"
+
+strjoin with space : "The quick brown fox"
+strjoin with dash  : "The-quick-brown-fox"
+
+Test string: "MATLAB programming is fun"
+contains("programming")  : 1
+contains("Python")       : 0
+startsWith("MATLAB")     : 1
+startsWith("Python")     : 0
+endsWith("fun")          : 1
+endsWith("boring")       : 0
+
+pi original    : 3.14159265
+pi as string   : "3.14159265"
+pi restored    : 3.14159265
+Round-trip error: 0.00e+00
+str2double("not a number") = NaN  (isnan: 1)
+
+sprintf result: "The answer is 42 and pi is approximately 3.14"
+Table header: "Name        Quiz1  Quiz2  Midterm  Final"
+
+Section 1 complete.
+
+--- Section 2: Writing Text Files ---
+
+Wrote text file: my_notes.txt
+First 4 lines of my_notes.txt:
+  [1] Lab 10: Strings and File I/O
+  [2] Generated on: 2026-02-25 10:00:00
+  [3] Script: strings_demo.m
+  [4]
+
+Section 2 complete.
+
+--- Section 3: Reading Text Files ---
+
+Wrote test file: test_read.txt
+
+Reading test_read.txt line by line:
+  Line 1: "Fruit: apples"
+  Line 2: "Fruit: bananas"
+  Line 3: "Fruit: cherries"
+  Line 4: "Fruit: dates"
+  Line 5: "Fruit: elderberries"
+
+Total lines read: 5
+Fruits extracted: apples, bananas, cherries, dates, elderberries
+
+Reading again (skipping blank lines):
+  "Fruit: apples"
+  "Fruit: bananas"
+  "Fruit: cherries"
+  "Fruit: dates"
+  "Fruit: elderberries"
+  "Fruit: figs"
+
+Section 3 complete.
+
+--- Section 4: Writing CSV Files ---
+
+Wrote CSV file: students_manual.csv  (5 data rows + header)
+
+File content:
+  Name,Quiz1,Quiz2,Midterm,Final,Grade
+  Alice,88,91,85,90,A
+  Bob,72,68,75,70,C
+  Carol,95,98,92,96,A
+  Dave,60,55,62,58,D
+  Eve,80,83,78,85,B
+
+Section 4 complete.
+
+--- Section 5: Reading CSV with readtable ---
+
+Loaded file   : ../data/sample_students.csv
+Table size    : 5 rows x 6 columns
+Column names  : Name  Quiz1  Quiz2  Midterm  Final  Grade
+
+    Name      Quiz1    Quiz2    Midterm    Final    Grade
+    _____     _____    _____    _______    _____    _____
+    Alice      88       91        85        90       A
+    Bob        72       68        75        70       C
+    Carol      95       98        92        96       A
+    Dave       60       55        62        58       D
+    Eve        80       83        78        85       B
+
+Quiz1 scores  : 88  72  95  60  80
+Mean Quiz1    : 79.00
+Max  Quiz1    : 95  (Carol)
+Min  Quiz1    : 60  (Dave)
+
+Weighted averages (w = [0.10, 0.10, 0.35, 0.45]):
+  Alice  : 87.75
+  Bob    : 71.90
+  Carol  : 94.45
+  Dave   : 60.35
+  Eve    : 81.30
+
+Students who passed the Final (>= 70):
+  Alice     Final = 90
+  Bob       Final = 70
+  Carol     Final = 96
+  Eve       Final = 85
+
+Section 5 complete.
+
+--- Section 6: Saving and Loading .mat Files ---
+
+Variables created in workspace:
+  student_names : cell array, 5 entries
+  scores_matrix : 5x4 double matrix
+  class_average : 79.4000
+  grade_map     : struct with fields A, B, C, D
+  computed_at   : "2026-02-25 10:00:00"
+
+Saved to: lab10_results.mat
+File size: 874 bytes
+
+Cleared all five variables.
+class_average exists: 0
+
+Loaded from: lab10_results.mat
+class_average restored : 79.4000
+student_names restored : Alice, Bob, Carol, Dave, Eve
+scores_matrix size     : 5x4
+grade_map.A threshold  : 90
+computed_at            : "2026-02-25 10:00:00"
+
+Loaded into struct "data":
+  data.class_average
+  data.computed_at
+  data.grade_map
+  data.scores_matrix
+  data.student_names
+Accessing via struct: data.class_average = 79.4000
+
+Saved subset: lab10_names_only.mat
+
+Section 6 complete.
+
+========================================
+  strings_demo.m finished successfully!
+========================================

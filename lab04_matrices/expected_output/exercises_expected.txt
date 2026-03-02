@@ -1,0 +1,23 @@
+=== Lab 04 Exercises ===
+
+--- Exercise 1: Magic Square ---
+Magic constant = 34
+
+--- Exercise 2: Matrix Operations ---
+Second column of A:
+   2
+   5
+   8
+
+After replacing row 3 with zeros:
+   1   2   3
+   4   5   6
+   0   0   0
+
+A * A' =
+  14  32   0
+  32  77   0
+   0   0   0
+
+--- Exercise 3: Linear System ---
+x =  1.0000,  y = -2.0000,  z = -2.0000

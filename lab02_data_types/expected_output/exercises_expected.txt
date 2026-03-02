@@ -1,0 +1,14 @@
+=== Lab 02 Exercises ===
+
+v1: value=500, class=int16, isnumeric=1
+v2: value=3.14, class=double, isnumeric=1
+v3: value=1, class=logical, isnumeric=0
+v4: value=Z, class=char, isnumeric=0
+Full name: Ada Lovelace
+Sentence: Ada Lovelace was born in 1815
+Contains 'born': 1
+Uppercase: ADA LOVELACE WAS BORN IN 1815
+Temperature: 22 C
+Is freezing: 0
+Is hot:      0
+Is comfortable: 1

@@ -1,0 +1,18 @@
+=== Lab 06 Exercises ===
+
+--- Exercise 1: Factorial ---
+10! = 3628800
+
+--- Exercise 2: Find Threshold ---
+Smallest n where n^2 > 500:  n = 23,  n^2 = 529
+
+--- Exercise 3: i+j Matrix ---
+   2   3   4   5   6
+   3   4   5   6   7
+   4   5   6   7   8
+   5   6   7   8   9
+   6   7   8   9  10
+
+--- Exercise 4: Fibonacci ---
+Sequence: 1  1  2  3  5  8  13  21  34  55  89  144  233  377  610  987  1597  2584  4181  6765
+First Fibonacci number > 100: 144

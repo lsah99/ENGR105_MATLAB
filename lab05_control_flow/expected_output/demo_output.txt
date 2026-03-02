@@ -1,0 +1,94 @@
+==========================================
+  Lab 05: CONTROL FLOW — DEMO SCRIPT
+==========================================
+
+--- Section 1: if / elseif / else ---
+
+Temperature: 22 C
+Description: warm
+
+Tracing through multiple temperatures:
+    -5 C  ->  freezing
+     0 C  ->  cold
+     5 C  ->  cold
+    15 C  ->  cool
+    22 C  ->  warm
+    35 C  ->  hot
+
+42 is positive.
+
+(Line after skipped if-block — always runs)
+
+--- Section 2: Combining Conditions ---
+
+x = 7
+AND: 7 is between 1 and 9 (single-digit positive).
+OR:  7 is either negative or greater than 5.
+NOT: 7 is not equal to 10.
+
+Speed 65: just over limit — minor infraction.
+
+It is raining and no umbrella — you will get wet!
+
+Short-circuit: n=0, so division was never attempted.
+
+--- Section 3: Grade Classifier ---
+
+Score     Grade
+-----     -----
+97        A
+91        A
+84        B
+76        C
+65        D
+55        F
+40        F
+
+Extended +/- grading for score = 87:
+Score 87 -> Grade B+
+
+Score 105 is invalid (must be 0-100).
+
+--- Section 4: switch/case with Strings ---
+
+Monday        ->  Weekday
+Saturday      ->  Weekend
+Wednesday     ->  Weekday
+Sunday        ->  Weekend
+Friday        ->  Weekday
+Holiday       ->  Unknown
+
+spring      ->  Flowers are blooming.
+summer      ->  Heat and sunshine.
+autumn      ->  Leaves are turning.
+fall        ->  Leaves are turning.
+winter      ->  Cold and possibly snowy.
+monsoon     ->  "monsoon" is not a standard season.
+
+--- Section 5: Numeric switch ---
+
+Calculator: a = 12, b = 4
+
+Operation 1: 12 + 4  =  16
+Operation 2: 12 - 4  =  8
+Operation 3: 12 * 4  =  48
+Operation 4: 12 / 4  =  3
+Operation 5: 12 ? 4  ->  Unknown operation
+
+Month-to-season lookup:
+Month  1  ->  Winter
+Month  4  ->  Spring
+Month  7  ->  Summer
+Month 10  ->  Autumn
+Month 13  ->  Invalid
+
+Traffic light states:
+Code 1: STOP  (red)
+Code 2: READY (yellow)
+Code 3: GO    (green)
+Code 4: UNKNOWN STATE
+
+==========================================
+     Control Flow demo complete!
+==========================================
+Now open exercises.m and complete all three exercises.

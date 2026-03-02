@@ -1,0 +1,16 @@
+=== Lab 05 Exercises ===
+
+--- Exercise 1: Sign and Parity ---
+-3 is negative and odd
+ 0 is zero and even
+ 4 is positive and even
+ 7 is positive and odd
+
+--- Exercise 2: BMI Calculator ---
+BMI = 22.86 -> Normal weight
+
+--- Exercise 3: Month Names ---
+1 -> January
+7 -> July
+12 -> December
+Invalid month: 15

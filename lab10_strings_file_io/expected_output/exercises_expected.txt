@@ -1,0 +1,19 @@
+=== Lab 10 Exercises ===
+
+--- Exercise 1: Vowel Counter ---
+"Hello MATLAB World" -> 5 vowels (expected 5) ✓
+"The quick brown fox" -> 5 vowels (expected 5) ✓
+"AEIOU aeiou" -> 10 vowels (expected 10) ✓
+
+--- Exercise 2: Temperature CSV ---
+Wrote temperatures.csv with 5 cities.
+Hottest city in July: Dubai (38°C)
+
+--- Exercise 3: Multiplication Table File ---
+Wrote mult_table.txt
+Reading back:
+1	2	3	4	5
+2	4	6	8	10
+3	6	9	12	15
+4	8	12	16	20
+5	10	15	20	25

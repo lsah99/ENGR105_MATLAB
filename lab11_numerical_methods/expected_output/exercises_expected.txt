@@ -1,0 +1,13 @@
+=== Lab 11 Exercises ===
+
+--- Exercise 1: All Roots of x^3 - 6x^2 + 11x - 6 ---
+Root 1: x = 1.000000,  f(root) =  0.00e+00
+Root 2: x = 2.000000,  f(root) =  0.00e+00
+Root 3: x = 3.000000,  f(root) =  0.00e+00
+
+--- Exercise 2: Integrate x^2 * exp(-x) ---
+trapz (n=100): 1.9963  |  integral(): 1.9963  |  exact: 1.9963
+
+--- Exercise 3: ODE  dy/dt = t*sin(y) ---
+Solution computed. Final value: y(5) ≈ [varies]
+(See figure window for plot)

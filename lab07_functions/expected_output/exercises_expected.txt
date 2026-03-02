@@ -1,0 +1,25 @@
+=== Lab 07 Exercises ===
+
+--- Exercise 1: rectanglePerimeter ---
+Perimeter of 6x4 rectangle: 20
+Perimeter of 3x7 rectangle: 20
+
+--- Exercise 2: gradeToGPA ---
+A -> 4.0
+B -> 3.0
+C -> 2.0
+D -> 1.0
+F -> 0.0
+
+--- Exercise 3: isPalindrome ---
+'radar' IS a palindrome
+'level' IS a palindrome
+'hello' is NOT a palindrome
+'racecar' IS a palindrome
+'world' is NOT a palindrome
+
+--- Exercise 4: sumDigits ---
+sumDigits(123) = 6
+sumDigits(9999) = 36
+sumDigits(1) = 1
+sumDigits(456) = 15
